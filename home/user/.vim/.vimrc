@@ -29,10 +29,12 @@ set textwidth=72
 se fo-=t
 " set statusline=...[%{&fo}]...
 " packadd! termdebug
-" packadd editorconfig
 " nix store (very slow)
 " set path+=/nix/store/**
 set exrc
 set secure
 runtime! ftplugin/man.vim
 set foldmethod=marker
+" editorconfig
+packadd! editorconfig
+" let g:EditorConfig_verbose = 1
